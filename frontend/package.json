@@ -16,7 +16,7 @@
     "@headlessui/vue": "^1.7.23",
     "@heroicons/vue": "^2.2.0",
     "@vueuse/core": "^13.2.0",
-    "axios": "^1.9.0",
+    "axios": "^1.11.0",
     "date-fns": "^4.1.0",
     "pinia": "^3.0.1",
     "vue": "^3.5.13",

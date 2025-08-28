@@ -33,7 +33,10 @@ def read_tasks(
     current_user: UserInDB = Depends(get_current_user)
 ):
     # Bug 1: Missing access control - removed the join with ProjectModel
-    query = db.query(TaskModel)
+    query = 
+    db.query(TaskModel)
+    .join(ProjectModel)
+    .filter(ProjectModel.owner_id == current_user.id)
     
     if status:
         # Bug 2: Case-sensitive status filter that might not match
